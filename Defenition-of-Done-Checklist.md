@@ -6,5 +6,5 @@
 6. Code is reviewed
 7. CI/CD pipes are giving green light
 8. Documentation updated
-9. Well done mate, give yourself a short break now
+9. Well done mate, you deserve a short break now
 
