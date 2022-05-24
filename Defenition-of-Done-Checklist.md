@@ -1,5 +1,3 @@
-# Checklist
-
 1. Produced code fulfills supposed functionalities
 2. Assumptions of User Story met
 3. Project builds without errors
